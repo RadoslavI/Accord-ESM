@@ -1,0 +1,15 @@
+# Editor / OS cruft
+.vs/
+.vscode/
+*.swp
+Thumbs.db
+desktop.ini
+
+# Claude Code local config (preview/launch settings, not needed by others)
+.claude/
+
+# Unrelated personal screenshot folders kept alongside this project in Dropbox
+Експлоатация/
+Стъпки/
+Съобщения/
+
